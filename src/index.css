@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+
+  body {
+    background-color: #080C14;
+    color: #F1F5F9;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom court grid overlay */
+.court-pattern {
+  background-size: 60px 60px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.glow-mesh {
+  background: radial-gradient(circle at 50% 0%, rgba(34, 197, 94, 0.15) 0%, rgba(14, 165, 233, 0.08) 35%, transparent 70%);
+}
+
+.glow-shuttle {
+  filter: drop-shadow(0 0 25px rgba(34, 197, 94, 0.45));
+}
+
+/* Modern glassmorphism */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(22, 34, 60, 0.75);
+  border-color: rgba(34, 197, 94, 0.35);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px -10px rgba(34, 197, 94, 0.15);
+}
+
+/* Glow button */
+.btn-volt {
+  background: linear-gradient(135deg, #22C55E 0%, #10B981 100%);
+  color: #04180A;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.35);
+  transition: all 0.25s ease;
+}
+.btn-volt:hover {
+  box-shadow: 0 0 30px rgba(34, 197, 94, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.08); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 6s ease-in-out infinite;
+}
