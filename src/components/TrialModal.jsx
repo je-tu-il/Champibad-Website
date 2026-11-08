@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Sparkles, CheckCircle2, Calendar, MapPin, Send, Trophy, ArrowRight } from 'lucide-react';
+import { X, Sparkles, CheckCircle2, Calendar, MapPin, Send, Trophy } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
 export default function TrialModal({ isOpen, onClose }) {

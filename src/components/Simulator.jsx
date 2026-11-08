@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Calculator, Check, FileText, Download, Sparkles, HelpCircle, Shield, ArrowRight } from 'lucide-react';
+import { Calculator, Check, FileText, Download, Sparkles, Shield, ArrowRight } from 'lucide-react';
 
 export default function Simulator({ onOpenTrialModal }) {
   const [profile, setProfile] = useState('adulte_loisir'); // adulte_loisir, adulte_comp, jeune

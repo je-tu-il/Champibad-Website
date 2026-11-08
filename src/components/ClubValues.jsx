@@ -1,5 +1,5 @@
 import React from 'react';
-import { HeartHandshake, Zap, Target, Trophy, Users, Shield, Smile, Sparkles } from 'lucide-react';
+import { HeartHandshake, Zap, Trophy, Users, Sparkles } from 'lucide-react';
 
 export default function ClubValues() {
   const pillars = [

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, ShieldCheck, UserCheck, Award, Heart } from 'lucide-react';
+import { Mail, Phone, UserCheck, Heart } from 'lucide-react';
 
 export default function BoardMembers() {
   const members = [

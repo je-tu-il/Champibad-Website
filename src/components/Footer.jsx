@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Heart, ShieldCheck, MapPin, Mail, Phone } from 'lucide-react';
+import { ArrowUp, ShieldCheck, MapPin, Mail, Phone } from 'lucide-react';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -87,7 +87,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
-            © {new Date().getFullYear()} ChampiBAD — Tous droits réservés. Association Loi 1901 Champigneulles.
+            © 2026 ChampiBAD — Tous droits réservés. Association Loi 1901 Champigneulles.
           </div>
 
           <div className="flex items-center gap-4">

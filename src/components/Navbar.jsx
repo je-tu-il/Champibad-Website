@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Sparkles, Calendar, Menu, X, ArrowRight, ShieldCheck, MapPin } from 'lucide-react';
+import { Sparkles, Calendar, Menu, X } from 'lucide-react';
 
 export default function Navbar({ onOpenTrialModal }) {
   const [scrolled, setScrolled] = useState(false);

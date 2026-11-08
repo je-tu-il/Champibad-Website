@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
-import { Calendar, Clock, MapPin, Navigation, CheckCircle2, AlertCircle, Sparkles, Filter } from 'lucide-react';
+import { Clock, MapPin, Navigation, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
 
 export default function ScheduleTracker({ onOpenTrialModal }) {
   const [filter, setFilter] = useState('all');
-
-  // Compute live current day info
-  const dayIndex = new Date().getDay(); // 0 is Sunday, 1 Monday, etc.
+  const [dayIndex] = useState(() => new Date().getDay());
 
   const sessions = [
     {

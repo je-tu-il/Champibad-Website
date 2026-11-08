@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, Trophy, Sparkles, Flame, PartyPopper, Users, ArrowUpRight } from 'lucide-react';
+import { Calendar, Trophy, Sparkles, Flame, PartyPopper, ArrowUpRight } from 'lucide-react';
 
 export default function Events({ onOpenTrialModal }) {
   const events = [

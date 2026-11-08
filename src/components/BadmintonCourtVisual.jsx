@@ -1,8 +1,7 @@
-import React, { useState } from 'react';
-import { Zap, Activity, Users, Shield } from 'lucide-react';
+import React from 'react';
+import { Zap } from 'lucide-react';
 
 export default function BadmintonCourtVisual() {
-  const [activeZone, setActiveZone] = useState('avant');
 
   return (
     <div className="relative w-full max-w-xl mx-auto rounded-3xl p-6 glass-panel border border-emerald-500/20 shadow-2xl shadow-emerald-950/40 overflow-hidden">

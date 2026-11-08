@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Sparkles, MapPin, ShieldCheck, Flame, Users2, Trophy, Clock } from 'lucide-react';
+import { ArrowRight, Sparkles, MapPin, ShieldCheck, Users2, Trophy, Clock } from 'lucide-react';
 import BadmintonCourtVisual from './BadmintonCourtVisual';
 
 export default function Hero({ onOpenTrialModal }) {
