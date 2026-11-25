@@ -36,7 +36,7 @@ export default function Navbar({ onOpenTrialModal }) {
           <a href="#" className="flex items-center gap-3 group">
             <div className="relative flex items-center justify-center w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-600 via-emerald-500 to-cyan-400 p-[2px] shadow-lg shadow-emerald-500/25 transition-transform duration-300 group-hover:scale-105">
               <div className="w-full h-full bg-[#0B1220] rounded-[14px] flex items-center justify-center overflow-hidden">
-                <img src="/shuttle.svg" alt="ChampiBAD Icon" className="w-7 h-7 drop-shadow-sm group-hover:rotate-12 transition-transform duration-300" />
+                <img src="./shuttle.svg" alt="ChampiBAD Icon" className="w-7 h-7 drop-shadow-sm group-hover:rotate-12 transition-transform duration-300" />
               </div>
             </div>
             <div>
